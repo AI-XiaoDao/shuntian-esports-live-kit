@@ -1,0 +1,98 @@
+{
+  "status": "pass",
+  "scanned_templates": 7,
+  "scanned_fields": 122,
+  "finding_count": 0,
+  "findings": [],
+  "replacements": [
+    {
+      "term": "考核打手",
+      "suggestion": "试训队员"
+    },
+    {
+      "term": "纯绿护航",
+      "suggestion": "绿玩带队"
+    },
+    {
+      "term": "纯绿接单",
+      "suggestion": "绿玩带队"
+    },
+    {
+      "term": "线下实体门店",
+      "suggestion": "线下实体"
+    },
+    {
+      "term": "点赞破10w",
+      "suggestion": "互动有礼"
+    },
+    {
+      "term": "点赞破10W",
+      "suggestion": "互动有礼"
+    },
+    {
+      "term": "不卡保底",
+      "suggestion": "上不封顶"
+    },
+    {
+      "term": "追缴包赔",
+      "suggestion": "安心保障"
+    },
+    {
+      "term": "入住跑刀",
+      "suggestion": "跑刀搭子"
+    },
+    {
+      "term": "出租哈弗币",
+      "suggestion": "哈弗币补给"
+    },
+    {
+      "term": "考核标准",
+      "suggestion": "试训标准"
+    },
+    {
+      "term": "考核",
+      "suggestion": "试训"
+    },
+    {
+      "term": "纯绿",
+      "suggestion": "绿玩"
+    },
+    {
+      "term": "体验单",
+      "suggestion": "体验局"
+    },
+    {
+      "term": "保底",
+      "suggestion": "冲"
+    },
+    {
+      "term": "接单中",
+      "suggestion": "在线中"
+    },
+    {
+      "term": "接单",
+      "suggestion": "在线"
+    },
+    {
+      "term": "打手",
+      "suggestion": "队员"
+    },
+    {
+      "term": "陪练",
+      "suggestion": "队员"
+    },
+    {
+      "term": "包赔",
+      "suggestion": "安心保障"
+    },
+    {
+      "term": "抽奖",
+      "suggestion": "互动"
+    },
+    {
+      "term": "roll",
+      "suggestion": "互动"
+    }
+  ],
+  "note": "工程词表自检，不代表平台官方审核结论。"
+}

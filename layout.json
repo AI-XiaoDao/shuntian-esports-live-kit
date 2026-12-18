@@ -1,0 +1,209 @@
+{
+  "canvas": { "width": 1920, "height": 1080 },
+  "package_name": "顺天电竞_三角洲直播场景_一键导入配置",
+  "config_version": "0.0.1",
+  "app_id": 2079,
+  "scenes": [
+    {
+      "key": "ready",
+      "name": "① 开播准备｜三角洲",
+      "orientation": "horizontal",
+      "sources": [
+        {
+          "key": "ready_bg",
+          "type": "image",
+          "name": "开播准备背景",
+          "file": "ready_bg.png",
+          "fit": "canvas"
+        },
+        {
+          "key": "ready_lower_third",
+          "type": "image",
+          "name": "左下信息条",
+          "file": "lower_third.png",
+          "x": 56,
+          "y": 890
+        },
+        {
+          "key": "ready_follow_badge",
+          "type": "image",
+          "name": "关注点赞贴片",
+          "file": "follow_badge.png",
+          "x": 1496,
+          "y": 956
+        }
+      ]
+    },
+    {
+      "key": "game",
+      "name": "② 游戏主屏｜三角洲",
+      "orientation": "horizontal",
+      "sources": [
+        {
+          "key": "game_monitor",
+          "type": "monitor",
+          "name": "全屏捕获 · 三角洲行动",
+          "payload": { "index": 0, "cursor": false },
+          "fit": "region",
+          "region": { "w": 1440, "h": 810 },
+          "x": 240,
+          "y": 135
+        },
+        {
+          "key": "game_frame_top",
+          "type": "image",
+          "name": "顶部品牌栏",
+          "file": "live_frame_top.png",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "key": "game_frame_bottom",
+          "type": "image",
+          "name": "底部信息栏",
+          "file": "live_frame_bottom.png",
+          "x": 0,
+          "y": 945
+        },
+        {
+          "key": "game_frame_left",
+          "type": "image",
+          "name": "左侧品牌栏",
+          "file": "live_frame_left.png",
+          "x": 0,
+          "y": 135
+        },
+        {
+          "key": "game_frame_right",
+          "type": "image",
+          "name": "右侧互动栏",
+          "file": "live_frame_right.png",
+          "x": 1680,
+          "y": 135
+        }
+      ]
+    },
+    {
+      "key": "examiner",
+      "name": "③ 考官模板｜试训标准",
+      "orientation": "horizontal",
+      "sources": [
+        {
+          "key": "examiner_monitor",
+          "type": "monitor",
+          "name": "全屏捕获 · 三角洲行动",
+          "payload": { "index": 0, "cursor": false },
+          "fit": "region",
+          "region": { "w": 1440, "h": 810 },
+          "x": 240,
+          "y": 135
+        },
+        {
+          "key": "examiner_frame",
+          "type": "image",
+          "name": "考官模板边框",
+          "file": "template_examiner_frame.png",
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    {
+      "key": "solo3",
+      "name": "④ 单三模板｜单人三排",
+      "orientation": "horizontal",
+      "sources": [
+        {
+          "key": "solo3_monitor",
+          "type": "monitor",
+          "name": "全屏捕获 · 三角洲行动",
+          "payload": { "index": 0, "cursor": false },
+          "fit": "region",
+          "region": { "w": 1440, "h": 810 },
+          "x": 240,
+          "y": 135
+        },
+        {
+          "key": "solo3_frame",
+          "type": "image",
+          "name": "单三模板边框",
+          "file": "template_solo3_frame.png",
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    {
+      "key": "trial",
+      "name": "⑤ 体验局模板｜互动有礼",
+      "orientation": "horizontal",
+      "sources": [
+        {
+          "key": "trial_monitor",
+          "type": "monitor",
+          "name": "全屏捕获 · 三角洲行动",
+          "payload": { "index": 0, "cursor": false },
+          "fit": "region",
+          "region": { "w": 1440, "h": 810 },
+          "x": 240,
+          "y": 135
+        },
+        {
+          "key": "trial_frame",
+          "type": "image",
+          "name": "体验局模板边框",
+          "file": "template_trial_frame.png",
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    {
+      "key": "runner",
+      "name": "⑥ 跑刀模板｜跑刀搭子",
+      "orientation": "horizontal",
+      "sources": [
+        {
+          "key": "runner_monitor",
+          "type": "monitor",
+          "name": "全屏捕获 · 三角洲行动",
+          "payload": { "index": 0, "cursor": false },
+          "fit": "region",
+          "region": { "w": 1440, "h": 810 },
+          "x": 240,
+          "y": 135
+        },
+        {
+          "key": "runner_frame",
+          "type": "image",
+          "name": "跑刀模板边框",
+          "file": "template_runner_frame.png",
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    {
+      "key": "end",
+      "name": "⑦ 下播谢幕｜三角洲",
+      "orientation": "horizontal",
+      "sources": [
+        {
+          "key": "end_bg",
+          "type": "image",
+          "name": "下播谢幕背景",
+          "file": "end_bg.png",
+          "fit": "canvas"
+        },
+        {
+          "key": "end_follow_badge",
+          "type": "image",
+          "name": "关注点赞贴片",
+          "file": "follow_badge.png",
+          "x": 770,
+          "y": 950
+        }
+      ]
+    }
+  ]
+}

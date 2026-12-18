@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+build/
+build_*/
+dist/
+*.spec
+
+# 本机编辑状态，不进入版本库
+user_preset.json
+
+# 编辑器与系统文件
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
